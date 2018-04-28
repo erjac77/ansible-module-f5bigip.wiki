@@ -1,5 +1,3 @@
-# Playbook examples
-
 * Disabling nodes or pool members for maintenance
 * Renewing an SSL certificate
 * Generating diagnostic data using the qkview utility
