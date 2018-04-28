@@ -1,0 +1,12 @@
+# Recipes
+
+* Disabling nodes or pool members for maintenance
+* Renewing an SSL certificate
+* Generating diagnostic data using the qkview utility
+* Onboarding a new BIG-IP
+* Deploying an application service (iApp)
+* Creating a pool and virtual server
+* Configuring a new administrative partition
+* Creating an active-standby configuration (HA)
+* Backing up BIG-IP configuration files (UCS)
+* LTM policy recipes
