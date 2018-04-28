@@ -1,4 +1,4 @@
-* [Testing](Playbooks-examples/test)
+* [Testing](Playbook-examples/test)
 * Disabling nodes or pool members for maintenance
 * Renewing an SSL certificate
 * Generating diagnostic data using the qkview utility
