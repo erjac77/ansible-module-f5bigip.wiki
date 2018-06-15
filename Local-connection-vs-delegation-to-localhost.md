@@ -1,13 +1,9 @@
-## Local Connection vs delegation to localhost
+## What's the difference?
 
-You need to know when to use `connection: local` and `delegate_to: localhost`.
+* `connection: local` runs your entire playbook _**play**_ locally
+* `delegate_to: localhost` runs a specific _**task**_ on the localhost
 
-### What's the difference?
-
-* `connection: local` runs your entire playbook **play** locally
-* `delegate_to: localhost` runs a specific **task** on the localhost
-
-### Which one to use?
+## Which one to use?
 
 If your play contains only F5 BIG-IP hosts, it make sense to use `connection: local` keyword on your entire play.
 
