@@ -5,7 +5,7 @@
 * [Generating diagnostic data using the qkview utility](Generating-diagnostic-data-using-qkview-utility)
 * Onboarding a new BIG-IP
 * Deploying an application service (iApp)
-* Creating a pool and virtual server
+* [Creating an HTTP virtual server](Creating-an-http-virtual-server)
 * Configuring a new administrative partition
 * Creating an active-standby configuration (HA)
 * Backing up BIG-IP configuration files (UCS)
