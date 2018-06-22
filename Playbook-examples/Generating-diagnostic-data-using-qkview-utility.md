@@ -1,7 +1,7 @@
 ```yaml
 ---
 
-- name: Generates diagnostic data
+- name: Generate diagnostic data
   hosts: bigips
   connection: local
   vars:
@@ -15,7 +15,7 @@
 
   tasks:
 
-    - name: Generates a Qkview file
+    - name: Generate a Qkview file
       f5bigip_util_qkview:
         f5_hostname: "{{ inventory_host }}"
         f5_username: "{{ http_user }}"
@@ -26,7 +26,7 @@
         timeout: "{{ qkview_timeout }}"
         exclude: "{{ qkview_exclude }}"
     
-    - name: Moves the Qkview file into the madm folder
+    - name: Move the Qkview file into the madm folder
       f5bigip_util_unix_mv:
         f5_hostname: "{{ inventory_host }}"
         f5_username: "{{ http_user }}"
@@ -36,7 +36,7 @@
         source_path: "{{ qkview_source_path }}"
         dest_path: "{{ qkview_dest_path }}"
     
-    - name: Downloads the Qkview file
+    - name: Download the Qkview file
       f5bigip_shared_file_transfer_madm:
         f5_hostname: "{{ inventory_host }}"
         f5_username: "{{ http_user }}"

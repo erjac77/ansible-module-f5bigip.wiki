@@ -1,7 +1,7 @@
 ## Setting the node state to Disabled
 
 ```yaml
-- name: Sets the node state to Disabled
+- name: Set the node state to Disabled
   f5bigip_ltm_node:
     f5_hostname: "{{ inventory_hostname }}"
     f5_username: "{{ http_user }}"
@@ -16,7 +16,7 @@
 ## Setting the node state to Forced Offline
 
 ```yaml
-- name: Sets the node state to Force Offline
+- name: Set the node state to Force Offline
   f5bigip_ltm_node:
     f5_hostname: "{{ inventory_hostname }}"
     f5_username: "{{ http_user }}"
@@ -32,7 +32,7 @@
 ## Setting the pool member state to Disabled
 
 ```yaml
-- name: Sets the pool member state to Disabled
+- name: Set the pool member state to Disabled
   f5bigip_ltm_pool_member:
     f5_hostname: "{{ inventory_hostname }}"
     f5_username: "{{ http_user }}"
@@ -48,7 +48,7 @@
 ## Setting the pool member state to Forced Offline
 
 ```yaml
-- name: Sets the pool member state to Force Offline
+- name: Set the pool member state to Force Offline
   f5bigip_ltm_pool_member:
     f5_hostname: "{{ inventory_hostname }}"
     f5_username: "{{ http_user }}"

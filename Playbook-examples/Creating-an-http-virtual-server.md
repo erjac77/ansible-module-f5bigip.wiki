@@ -1,7 +1,7 @@
 ```yaml
 ---
 
-- name: Configures an HTTP virtual server
+- name: Configure an HTTP virtual server
   hosts: bigips
   connection: local
   vars:
@@ -31,7 +31,7 @@
 
   tasks:
 
-    - name: Creates a pool
+    - name: Create a pool
       f5bigip_ltm_pool:
         f5_hostname: "{{ inventory_host }}"
         f5_username: "{{ http_user }}"
@@ -43,7 +43,7 @@
         load_balancing_mode: "{{ pool_load_balancing_mode }}"
         state: present
 
-    - name: Adds members to the pool
+    - name: Add members to the pool
       f5bigip_ltm_pool_member:
         f5_hostname: "{{ inventory_host }}"
         f5_username: "{{ http_user }}"
@@ -57,7 +57,7 @@
         state: present
       with_items: "{{ pool_members }}"
 
-    - name: Creates a virtual server
+    - name: Create a virtual server
       f5bigip_ltm_virtual:
         f5_hostname: "{{ inventory_host }}"
         f5_username: "{{ http_user }}"
@@ -74,7 +74,7 @@
         vlans_enabled: "{{ virtual_vlans_enabled }}"
         state: present
 
-    - name: Adds profiles to the virtual server
+    - name: Add profiles to the virtual server
       f5bigip_ltm_virtual_profile:
         f5_hostname: "{{ inventory_host }}"
         f5_username: "{{ http_user }}"
@@ -87,7 +87,7 @@
         state: present
       with_items: "{{ virtual_profiles }}"
 
-    - name: Adds persistence to the virtual server
+    - name: Add persistence to the virtual server
       f5bigip_ltm_virtual:
         f5_hostname: "{{ inventory_host }}"
         f5_username: "{{ http_user }}"
