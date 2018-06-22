@@ -89,10 +89,10 @@
 
     - name: Adds persistence to the virtual server
       f5bigip_ltm_virtual:
-        f5_hostname: "{{ bigip_host }}"
-        f5_username: "{{ bigip_username }}"
-        f5_password: "{{ bigip_password }}"
-        f5_port: "{{ bigip_port }}"
+        f5_hostname: "{{ inventory_host }}"
+        f5_username: "{{ http_user }}"
+        f5_password: "{{ http_pass }}"
+        f5_port: "{{ http_port }}"
         name: "{{ virtual_name }}"
         partition: "{{ bigip_partition }}"
         persist: "{{ virtual_persists }}"
