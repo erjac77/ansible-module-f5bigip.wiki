@@ -5,6 +5,7 @@
 
 ## Which one to use?
 
-If your play contains only F5 BIG-IP hosts, it make sense to use `connection: local` keyword on your entire play.
+If your play contains only F5 BIG-IP hosts, it make sense to use `connection: local` keyword for your entire play.
 
-However, if your play mixes remote hosts (like F5 BIG-IP systems and Web Servers), it make sense to use `delegate_to: localhost` keyword on your F5 BIG-IP tasks.
+However, if your play mixes remote hosts (like F5 BIG-IP systems and Web Servers), it make sense to use
+`delegate_to: localhost` keyword on your F5 BIG-IP tasks and let other tasks use the default remote connection.
