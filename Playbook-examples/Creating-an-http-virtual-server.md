@@ -4,6 +4,8 @@
 - name: Configure an HTTP virtual server
   hosts: bigips
   connection: local
+  roles:
+    - erjac77.module-f5bigip
   vars:
     bigip_partition: Common
     pool_name: my_pool

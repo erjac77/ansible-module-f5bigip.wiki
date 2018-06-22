@@ -4,6 +4,8 @@
 - name: Generate diagnostic data
   hosts: bigips
   connection: local
+  roles:
+    - erjac77.module-f5bigip
   vars:
     qkview_file_name: "{{ inventory_hostname }}.qkview"
     qkview_max_file_size: 0
