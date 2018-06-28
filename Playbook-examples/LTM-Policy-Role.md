@@ -17,7 +17,7 @@ _main.yml_
     f5_port: "{{ http_port }}"
     name: "{{ policy.name }}"
     partition: "{{ bigip_partition }}"
-    sub_path: "{{ policy_drafts | default('Drafts') }}"
+    sub_path: "{{ policy.drafts | default('Drafts') }}"
     description: "{{ policy.description | default(omit) }}"
     strategy: "{{ policy.strategy | default(omit) }}"
     state: present
