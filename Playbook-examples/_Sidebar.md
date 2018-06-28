@@ -1,11 +1,11 @@
-* [Disabling nodes or pool members for maintenance](Disabling-nodes-or-pool-members-for-maintenance)
+* [Disabling Nodes or Pool Members for maintenance](Disabling-Nodes-or-Pool-Members-for-maintenance)
 * Renewing an SSL certificate
-* [Generating diagnostic data using the Qkview utility](Generating-diagnostic-data-using-qkview-utility)
+* [Generating diagnostic data using the Qkview utility](Generating-diagnostic-data-using-Qkview-utility)
 * Onboarding a new BIG-IP
-* Deploying an application service (iApp)
-* [Creating an HTTP virtual server](Creating-an-http-virtual-server)
-* Configuring a new administrative partition
-* Creating an active-standby configuration (HA)
+* Deploying an Application Service (iApp)
+* [Creating an HTTP Virtual Server](Creating-an-HTTP-Virtual-Server)
+* Configuring a new Administrative Partition
+* Creating an Active-Standby configuration (HA)
 * Backing up BIG-IP configuration files (UCS)
-* [LTM policy recipes I](Ltm-policy-recipes-1)
-* [LTM policy recipes II](Ltm-policy-recipes-2)
+* [LTM Policy Recipes I](LTM-Policy-Recipes-I)
+* [LTM Policy Recipes II](LTM-Policy-Recipes-II)

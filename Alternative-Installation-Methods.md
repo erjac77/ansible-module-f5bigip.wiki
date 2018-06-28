@@ -19,8 +19,8 @@ ansible-galaxy install git+https://github.com/erjac77/ansible-module-f5bigip.git
 
 ## Clone Repository and Library Search Path
 
-You can also clone the git repository, copy the content of the **module-f5bigip** role's `./library` directory into your
-project's `./library` directory.
+You can also clone the git repository and copy the content of the **module-f5bigip** role's `./library` directory into
+your project's `./library` directory.
 
 ```shell
 [root@ansible ~]# git clone https://github.com/erjac77/ansible-module-f5bigip.git

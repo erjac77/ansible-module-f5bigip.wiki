@@ -1,3 +1,3 @@
-* [Playbook Examples](Playbook-examples)
-* [Local Connection vs delegation to localhost](Local-connection-vs-delegation-to-localhost)
-* [Alternative Installation Methods](Alternative-installation-methods)
+* [Playbook Examples](Playbook-Examples)
+* [Local Connection vs Delegation to localhost](Local-Connection-vs-Delegation-to-localhost)
+* [Alternative Installation Methods](Alternative-Installation-Methods)

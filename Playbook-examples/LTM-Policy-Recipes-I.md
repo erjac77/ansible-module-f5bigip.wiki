@@ -1,6 +1,8 @@
-These recipes are based on a [technical article](https://devcentral.f5.com/articles/ltm-policy-recipes) on DevCentral.
+The playbooks shown below are based on the following DevCentral technical article:
+[LTM Policy Recipes](https://devcentral.f5.com/articles/ltm-policy-recipes)
 
-They also used a [role](Ltm-policy-role) to abstract the configuration of an LTM Policy.
+They also used the following role to abstract the configuration of an LTM Policy:
+[LTM Policy Role](LTM-Policy-Role) 
 
 ## Preventing the Nimda worm
 
