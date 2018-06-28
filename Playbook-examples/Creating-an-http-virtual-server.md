@@ -7,6 +7,9 @@
   roles:
     - erjac77.module-f5bigip
   vars:
+    http_user: admin
+    http_pass: admin
+    http_port: 443
     bigip_partition: Common
     pool_name: my_pool
     pool_description: My pool
@@ -35,7 +38,7 @@
 
     - name: Create a pool
       f5bigip_ltm_pool:
-        f5_hostname: "{{ inventory_host }}"
+        f5_hostname: "{{ inventory_hostname }}"
         f5_username: "{{ http_user }}"
         f5_password: "{{ http_pass }}"
         f5_port: "{{ http_port }}"
@@ -47,7 +50,7 @@
 
     - name: Add members to the pool
       f5bigip_ltm_pool_member:
-        f5_hostname: "{{ inventory_host }}"
+        f5_hostname: "{{ inventory_hostname }}"
         f5_username: "{{ http_user }}"
         f5_password: "{{ http_pass }}"
         f5_port: "{{ http_port }}"
@@ -61,7 +64,7 @@
 
     - name: Create a virtual server
       f5bigip_ltm_virtual:
-        f5_hostname: "{{ inventory_host }}"
+        f5_hostname: "{{ inventory_hostname }}"
         f5_username: "{{ http_user }}"
         f5_password: "{{ http_pass }}"
         f5_port: "{{ http_port }}"
@@ -78,7 +81,7 @@
 
     - name: Add profiles to the virtual server
       f5bigip_ltm_virtual_profile:
-        f5_hostname: "{{ inventory_host }}"
+        f5_hostname: "{{ inventory_hostname }}"
         f5_username: "{{ http_user }}"
         f5_password: "{{ http_pass }}"
         f5_port: "{{ http_port }}"
@@ -91,7 +94,7 @@
 
     - name: Add persistence to the virtual server
       f5bigip_ltm_virtual:
-        f5_hostname: "{{ inventory_host }}"
+        f5_hostname: "{{ inventory_hostname }}"
         f5_username: "{{ http_user }}"
         f5_password: "{{ http_pass }}"
         f5_port: "{{ http_port }}"
