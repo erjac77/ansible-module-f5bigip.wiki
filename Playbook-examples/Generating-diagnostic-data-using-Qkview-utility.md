@@ -1,6 +1,4 @@
 ```yaml
----
-
 - name: Generate diagnostic data
   hosts: bigips
   connection: local

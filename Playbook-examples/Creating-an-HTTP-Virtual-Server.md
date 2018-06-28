@@ -1,6 +1,4 @@
 ```yaml
----
-
 - name: Configure an HTTP virtual server
   hosts: bigips
   connection: local
