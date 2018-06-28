@@ -9,4 +9,5 @@
 * Configuring a new administrative partition
 * Creating an active-standby configuration (HA)
 * Backing up BIG-IP configuration files (UCS)
-* LTM policy recipes
+* [LTM policy recipes I](Ltm-policy-recipes-1)
+* [LTM policy recipes II](Ltm-policy-recipes-2)
