@@ -1,6 +1,8 @@
-These recipes are based on a [technical article](https://devcentral.f5.com/articles/ltm-policy-recipes-ii) on DevCentral.
+The playbooks shown below are based on the following DevCentral technical article:
+[LTM Policy Recipes](https://devcentral.f5.com/articles/ltm-policy-recipes-ii)
 
-They also used a [role](Ltm-policy-role) to abstract the configuration of an LTM Policy.
+They also used the following role to abstract the configuration of an LTM Policy:
+[LTM Policy Role](LTM-Policy-Role) 
 
 ## Forcing SSL connections
 
