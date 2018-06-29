@@ -1,9 +1,9 @@
 ```
 roles/
-    ltm_configure_policy/
+    configure_ltm_policy/
         tasks/
             main.yml
-            rules.yml
+            rule.yml
 ```
 
 _main.yml_
@@ -43,7 +43,7 @@ _main.yml_
   delegate_to: localhost
 ```
 
-_rules.yml_
+_rule.yml_
 ```yaml
 - name: Add rule
   f5bigip_ltm_policy_rule:

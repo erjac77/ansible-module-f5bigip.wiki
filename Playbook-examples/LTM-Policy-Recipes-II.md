@@ -25,7 +25,7 @@ They also used the following role to abstract the configuration of an LTM Policy
       requires:
         - http
       rules:
-        - name: r1
+        - name: rule-1
           actions:
             - name: 0
               http_reply: True
@@ -39,7 +39,7 @@ They also used the following role to abstract the configuration of an LTM Policy
 
     - name: Configure the policy
       include_role:
-        name: ltm_configure_policy
+        name: configure_ltm_policy
 ```
 
 ## Rewrite URI without issuing a redirect
@@ -61,20 +61,20 @@ They also used the following role to abstract the configuration of an LTM Policy
       requires:
         - http
       rules:
-        - name: r1
+        - name: rule-1
           conditions:
             - name: 0
               http_uri: True
               path: True
               starts_with: True
               values:
-                - "/private"
+                - /private
           actions:
             - name: 0
               http_uri: True
               replace: True
               path: True
-              value: "/public/"
+              value: /public/
           ordinal: 1
       strategy: /Common/first-match
       drafts: Drafts
@@ -83,7 +83,7 @@ They also used the following role to abstract the configuration of an LTM Policy
 
     - name: Configure the policy
       include_role:
-        name: ltm_configure_policy
+        name: configure_ltm_policy
 ```
 
 ## Prevent other sites from using images
@@ -105,13 +105,13 @@ They also used the following role to abstract the configuration of an LTM Policy
       requires:
         - http
       rules:
-        - name: r1
+        - name: rule-1
           conditions:
             - name: 0
               http_referer: True
               contains: False
               values:
-                - "mydomain.com"
+                - mydomain.com
             - name: 1
               http_uri: True
               extension: True
@@ -124,7 +124,7 @@ They also used the following role to abstract the configuration of an LTM Policy
               http_uri: True
               replace: True
               path: True
-              value: "/images/unavailable.jpg"
+              value: /images/unavailable.jpg
           ordinal: 1
       strategy: /Common/first-match
       drafts: Drafts
@@ -133,5 +133,5 @@ They also used the following role to abstract the configuration of an LTM Policy
 
     - name: Configure the policy
       include_role:
-        name: ltm_configure_policy
+        name: configure_ltm_policy
 ```

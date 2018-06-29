@@ -35,9 +35,9 @@ They also used the following role to abstract the configuration of an LTM Policy
               http_uri: True
               contains: True
               values:
-                - "root.exe"
-                - "admin.dll"
-                - "cmd.exe"
+                - root.exe
+                - admin.dll
+                - cmd.exe
           ordinal: 1
       strategy: /Common/first-match
       drafts: Drafts
@@ -46,7 +46,7 @@ They also used the following role to abstract the configuration of an LTM Policy
 
     - name: Configure the policy
       include_role:
-        name: ltm_configure_policy
+        name: configure_ltm_policy
 ```
 
 ## Preventing spoofing of X-Forwarded-For
@@ -83,7 +83,7 @@ They also used the following role to abstract the configuration of an LTM Policy
 
     - name: Configure the policy
       include_role:
-        name: ltm_configure_policy
+        name: configure_ltm_policy
 ```
 
 ## Mitigating Shellshock
@@ -130,7 +130,7 @@ They also used the following role to abstract the configuration of an LTM Policy
 
     - name: Configure the policy
       include_role:
-        name: ltm_configure_policy
+        name: configure_ltm_policy
 ```
 
 ## Selective compression
@@ -167,14 +167,14 @@ They also used the following role to abstract the configuration of an LTM Policy
               tm_name: Content-type
               starts_with: True
               values:
-                - "text/"
+                - text/
             - name: 1
               cpu_usage: True
               response: True
               last_1min: True
               less_or_equal: True
               values:
-                - "5"
+                - 5
           ordinal: 1
       strategy: /Common/first-match
       drafts: Drafts
@@ -183,5 +183,5 @@ They also used the following role to abstract the configuration of an LTM Policy
 
     - name: Configure the policy
       include_role:
-        name: ltm_configure_policy
+        name: configure_ltm_policy
 ```
