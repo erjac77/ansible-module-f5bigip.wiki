@@ -20,16 +20,18 @@
     virtual_destination: "/{{ bigip_partition }}/10.10.20.201:80"
     virtual_ip_protocol: tcp
     virtual_pool: "/{{ bigip_partition }}/{{ pool_name }}"
-    virtual_sat: automap
+    virtual_sat: {
+      type: automap
+    }
     virtual_vlans:
       - "/{{ bigip_partition }}/external"
     virtual_vlans_enabled: true
     virtual_profiles:
-      - { name: /Common/tcp, context: all }
-      - { name: /Common/http, context: all }
-      - { name: /Common/oneconnect, context: all }
+      - { name: tcp, partition: Common, context: all }
+      - { name: http, partition: Common, context: all }
+      - { name: oneconnect, partition: Common, context: all }
     virtual_persists:
-      - { partition: Common, name: 'cookie', tmDefault: 'yes' }
+      - { name: 'cookie', partition: Common, tmDefault: 'yes' }
     virtual_fallback_persistence: '/Common/source_addr'
 
   tasks:
